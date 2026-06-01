@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusAI — AI automatizácia pre firmy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Nexus<span>AI</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Služby</a></li>
+        <li><a href="#how">Ako to funguje</a></li>
+        <li><a href="#results">Výsledky</a></li>
+        <li><a href="#pricing">Cenník</a></li>
+        <li><a href="#contact" class="btn btn-sm">Začať</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="badge">Dôveruje nám viac ako 200 firiem</div>
+      <h1>Zautomatizujte všetko.<br /><span class="gradient-text">Rastite rýchlejšie.</span></h1>
+      <p class="hero-sub">Vytvárame vlastné AI systémy, ktoré eliminujú opakujúcu sa prácu, znižujú náklady a otvárajú nové možnosti rastu — bez toho, aby ste museli prijať jediného nového zamestnanca.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Rezervovať bezplatnú konzultáciu</a>
+        <a href="#services" class="btn btn-ghost">Pozrieť, čo tvoríme →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">80%</span><span class="stat-label">Zníženie nákladov</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10x</span><span class="stat-label">Rýchlejšie procesy</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">48h</span><span class="stat-label">Prvá automatizácia live</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos-label">Využívajú nás tímy v spoločnostiach</p>
+      <div class="logos-row">
+        <span class="logo-item">Acme Corp</span>
+        <span class="logo-item">Vertex Labs</span>
+        <span class="logo-item">Pulsify</span>
+        <span class="logo-item">GridWave</span>
+        <span class="logo-item">Nimbus Group</span>
+        <span class="logo-item">CoreStack</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Služby</div>
+        <h2>AI, ktoré pracuje <span class="gradient-text">pre vašu firmu</span></h2>
+        <p>Tvoríme riešenia na mieru — nie hotové nástroje. Každý systém je navrhnutý presne podľa vašich firemných procesov.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="card card-featured">
+          <div class="card-icon">⚡</div>
+          <h3>Automatizácia procesov</h3>
+          <p>Nahraďte manuálne a opakujúce sa úlohy inteligentnými pracovnými tokmi. Od zadávania údajov až po schvaľovanie — plne automatizované od začiatku do konca.</p>
+          <ul class="card-list">
+            <li>Spracovanie faktúr a dokumentov</li>
+            <li>Synchronizácia a obohacovanie dát v CRM</li>
+            <li>Viacstupňové schvaľovacie procesy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🤖</div>
+          <h3>AI agenti a chatboty</h3>
+          <p>Nasadíme AI agentov, ktorí vybavujú zákaznícku podporu, kvalifikáciu potenciálnych zákazníkov a internú asistenciu 24 hodín denne, 7 dní v týždni — bez potreby živého operátora.</p>
+          <ul class="card-list">
+            <li>Natrénovaní na vašich firemných dátach</li>
+            <li>Multikanálovo (web, Slack, e-mail)</li>
+            <li>Odovzdanie živému agentovi podľa potreby</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>Dátová a analytická AI</h3>
+          <p>Premeňte surové firemné dáta na poznatky v reálnom čase pomocou AI dashboardov, prediktívnych modelov a automatizovaného reportingu.</p>
+          <ul class="card-list">
+            <li>Automatizované týždenné a mesačné reporty</li>
+            <li>Prediktívne prognózy predaja</li>
+            <li>Detekcia anomálií a upozornenia</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✍️</div>
+          <h3>Obsahová a marketingová AI</h3>
+          <p>Generujte kvalitný obsah vo veľkom množstve — blogy, reklamy, e-maily a príspevky na sociálne siete v súlade s hlasom vašej značky.</p>
+          <ul class="card-list">
+            <li>Obsahové pipeliny pre SEO</li>
+            <li>Personalizované e-mailové sekvencie</li>
+            <li>Generovanie a testovanie reklamných textov</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🔗</div>
+          <h3>Systémové integrácie</h3>
+          <p>Prepojíme celý váš technologický stack — CRM, ERP, helpdesk, e-commerce — pomocou AI middleware, ktorý udržiava všetko synchronizované.</p>
+          <ul class="card-list">
+            <li>Náhrada za Zapier alebo Make</li>
+            <li>Vlastná orchestrácia API</li>
+            <li>Dátové pipeliny v reálnom čase</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>AI stratégia a poradenstvo</h3>
+          <p>Neviete, kde začať? Auditujeme vaše procesy a zostavíme prioritizovanú mapu krokov na dosiahnutie maximálnej návratnosti investícií z AI.</p>
+          <ul class="card-list">
+            <li>Posúdenie pripravenosti na AI</li>
+            <li>Plán automatizácie na mieru</li>
+            <li>Priebežná poradenská podpora</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Postup</div>
+        <h2>Od nuly k <span class="gradient-text">automatizácii</span> za pár dní</h2>
+        <p>Overený 4-krokový proces, vďaka ktorému bude vaša prvá automatizácia spustená rýchlo — a potom sa škáluje ďalej.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Úvodný hovor</h3>
+          <p>Zmapujeme vaše súčasné procesy, identifikujeme úzke miesta a nájdeme príležitosti s najvyššou návratnosťou investícií.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Návrh a rozsah</h3>
+          <p>Pripravíme podrobný plán s harmonogramom, integráciami a očakávanými výsledkami — bez prekvapení.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Vývoj a nasadenie</h3>
+          <p>Naši vývojári systém postavia a otestujú. Prvá automatizácia je zvyčajne spustená do 48 hodín od zahájenia.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Monitorovanie a škálovanie</h3>
+          <p>Sledujeme výkonnosť, iterujeme a zavádzame ďalšie automatizácie tak, ako rastie vaša dôvera v systém.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results section" id="results">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Výsledky</div>
+        <h2>Skutočné čísla od <span class="gradient-text">skutočných klientov</span></h2>
+      </div>
+      <div class="testimonials">
+
+        <div class="testimonial">
+          <div class="quote">„NexusAI zautomatizoval celý náš onboardingový proces. To, čo trvalo 3 dni, prebehne teraz za 2 hodiny. Prevádzkové náklady sme znížili o 60 % už v prvom mesiaci."</div>
+          <div class="testimonial-author">
+            <div class="avatar">JM</div>
+            <div>
+              <div class="author-name">James Mitchell</div>
+              <div class="author-role">COO, Vertex Labs</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="quote">„Nahradili sme päťčlenný tím manuálnych spracovateľov dát jedným AI pracovným tokom. Presnosť vzrástla z 94 % na 99,8 %. Návratnosť investícií za menej ako 6 týždňov."</div>
+          <div class="testimonial-author">
+            <div class="avatar">SR</div>
+            <div>
+              <div class="author-name">Sarah Rhodes</div>
+              <div class="author-role">VP Operations, Pulsify</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="quote">„AI chatbot vybavuje 78 % našich podporných ticketov bez akéhokoľvek zásahu človeka. Spokojnosť zákazníkov sa dokonca zvýšila, pretože odpovede sú okamžité a dostupné non-stop."</div>
+          <div class="testimonial-author">
+            <div class="avatar">DK</div>
+            <div>
+              <div class="author-name">David Kim</div>
+              <div class="author-role">Head of CX, GridWave</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="tag">Cenník</div>
+        <h2>Jednoduché a <span class="gradient-text">transparentné</span> ceny</h2>
+        <p>Žiadne skryté poplatky. Vyberte si plán alebo požiadajte o individuálnu ponuku.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="plan">
+          <div class="plan-name">Štart</div>
+          <div class="plan-price">2 500 €<span>/mes.</span></div>
+          <div class="plan-desc">Ideálne pre malé tímy s 1–2 potrebami automatizácie.</div>
+          <ul class="plan-features">
+            <li>✓ Až 2 automatizačné pracovné toky</li>
+            <li>✓ 1 AI agent alebo chatbot</li>
+            <li>✓ 2 systémové integrácie</li>
+            <li>✓ Mesačný report výkonnosti</li>
+            <li>✓ Podpora cez e-mail</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Začať</a>
+        </div>
+
+        <div class="plan plan-popular">
+          <div class="popular-badge">Najpopulárnejší</div>
+          <div class="plan-name">Rast</div>
+          <div class="plan-price">6 500 €<span>/mes.</span></div>
+          <div class="plan-desc">Pre rastúce firmy pripravené automatizovať viaceré oddelenia.</div>
+          <ul class="plan-features">
+            <li>✓ Až 8 automatizačných pracovných tokov</li>
+            <li>✓ 3 AI agenti s pokročilým tréningom</li>
+            <li>✓ Neobmedzené integrácie</li>
+            <li>✓ Týždenné reporty a analytika</li>
+            <li>✓ Dedikovaný account manažér</li>
+            <li>✓ Prioritná podpora cez Slack</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Začať</a>
+        </div>
+
+        <div class="plan">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price">Individuálne</div>
+          <div class="plan-desc">Komplexná AI transformácia s dedikovaným inžinierskym tímom.</div>
+          <ul class="plan-features">
+            <li>✓ Neobmedzené automatizácie</li>
+            <li>✓ Tréning vlastného AI modelu</li>
+            <li>✓ Onboarding na kľúč</li>
+            <li>✓ Možnosť nasadenia na vlastných serveroch</li>
+            <li>✓ Podpora SLA a compliance</li>
+            <li>✓ Podpora 24/7 s dedikovaným tímom</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Kontaktovať obchod</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-text">
+          <div class="tag">Porozprávajme sa</div>
+          <h2>Rezervujte si bezplatnú <span class="gradient-text">strategickú konzultáciu</span></h2>
+          <p>Počas 30 minút identifikujeme vaše top 3 príležitosti na automatizáciu a odovzdáme vám konkrétny plán — bez akéhokoľvek záväzku.</p>
+          <ul class="contact-perks">
+            <li>✓ Bezplatný audit procesov</li>
+            <li>✓ Individuálny odhad návratnosti investícií</li>
+            <li>✓ Bez obchodného tlaku</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" placeholder="Vaše meno" required />
+            <input type="text" placeholder="Názov spoločnosti" required />
+          </div>
+          <input type="email" placeholder="Pracovný e-mail" required />
+          <select>
+            <option value="" disabled selected>Oblasť záujmu</option>
+            <option>Automatizácia procesov</option>
+            <option>AI agenti a chatboty</option>
+            <option>Dátová a analytická AI</option>
+            <option>Obsahová a marketingová AI</option>
+            <option>Systémové integrácie</option>
+            <option>AI stratégia a poradenstvo</option>
+          </select>
+          <textarea placeholder="Opíšte nám váš najväčší prevádzkový problém..." rows="4"></textarea>
+          <button type="submit" class="btn btn-primary btn-full">Rezervovať bezplatnú konzultáciu →</button>
+          <p class="form-note">Odpovieme do 24 hodín. Žiadny spam, nikdy.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">Nexus<span>AI</span></a>
+      <p class="footer-copy">© 2026 NexusAI. Všetky práva vyhradené.</p>
+      <div class="footer-links">
+        <a href="#">Ochrana súkromia</a>
+        <a href="#">Podmienky</a>
+        <a href="#">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
